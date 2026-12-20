@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<title>Street Brasil Fighters</title>
+<link rel="stylesheet" href="style.css">
+<script>window.R = function (p) { return (window.ASSETS && window.ASSETS[p]) || p; };</script>
+</head>
+<body>
+<div id="app">
+
+  <div id="hud">
+    <div class="healthWrap left">
+      <div class="charName" id="p1Name">-</div>
+      <div class="healthBarBg"><div class="healthBar" id="p1Health"></div></div>
+      <div class="specialBarBg"><div class="specialBar" id="p1Special"></div></div>
+    </div>
+
+    <div class="midHud">
+      <div id="roundIndicator">Round 1</div>
+      <div id="timer">60</div>
+    </div>
+
+    <div class="healthWrap right">
+      <div class="charName" id="p2Name">-</div>
+      <div class="healthBarBg"><div class="healthBar" id="p2Health"></div></div>
+      <div class="specialBarBg"><div class="specialBar" id="p2Special"></div></div>
+    </div>
+  </div>
+
+  <div id="canvasWrap">
+    <canvas id="game" width="800" height="400"></canvas>
+
+    <div id="titleScreen" class="overlay titleBg">
+      <h1>STREET BRASIL FIGHTERS</h1>
+      <p class="blink">Toque para começar</p>
+    </div>
+
+    <div id="selectScreen" class="overlay hidden">
+      <h2>Escolha seu lutador</h2>
+      <div id="selectGrid"></div>
+    </div>
+
+    <div id="vsScreen" class="overlay hidden">
+      <div id="vsText"></div>
+    </div>
+
+    <div id="endScreen" class="overlay hidden">
+      <div id="endText"></div>
+      <button id="rematchBtn">Jogar de novo</button>
+    </div>
+
+    <div id="speechBubble" class="hidden"></div>
+  </div>
+
+  <div id="controls">
+    <div id="dpad">
+      <button id="btnUp" class="dbtn">▲</button>
+      <div class="drow">
+        <button id="btnLeft" class="dbtn">◀</button>
+        <button id="btnRight" class="dbtn">▶</button>
+      </div>
+      <button id="btnDown" class="dbtn">▼</button>
+    </div>
+    <div id="actionBtns">
+      <button id="btnPunch" class="abtn">SOCO</button>
+      <button id="btnKick" class="abtn">CHUTE</button>
+      <button id="btnSpecial" class="abtn special">PODER</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="characters.js"></script>
+<script src="backgrounds.js"></script>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
